@@ -22,6 +22,12 @@ LeetKit is designed to help you practice coding problems systematically while le
 - **Comprehensive Testing**: Unit tests for every problem
 - **Easy Extension**: Simple script to add new problems
 
+## 🎯 Daily Goal
+
+**Target: Solve at least 3 LeetCode problems per day!** 🚀
+
+This project is structured to support consistent daily practice. Each problem you add to LeetKit represents progress toward your coding interview preparation and algorithmic thinking skills. The systematic approach with design patterns ensures you're not just solving problems, but building a solid foundation for software engineering.
+
 ## 🏗️ Project Structure
 
 ```
