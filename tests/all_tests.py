@@ -1,6 +1,8 @@
 import unittest
 from problems.two_sum.test import TestTwoSum
-from problems.palindrom_number.test import TestPalindromNumber 
+from problems.palindrom_number.test import TestPalindromNumber
+from problems.valid_parentheses.test import TestValidParentheses
+from problems.removeDuplicates.test import TestRemoveDuplicates
 
 if __name__ == "__main__":
     unittest.main()
