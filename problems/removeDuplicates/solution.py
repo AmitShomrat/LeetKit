@@ -1,6 +1,7 @@
 class Solution():
     def removeDuplicates(self, nums: list[int]) -> int:
         """
+            LeetCode Level: Easy.
             Given list on integers in Non-decending order return the k unique values and remove the duplicate in-place suche that
             each unique element appears only once.
         """

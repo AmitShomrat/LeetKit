@@ -1,6 +1,7 @@
 class Solution:
     def is_pal (self, x: int) -> bool:
         """
+            LeetCode Level: Easy.
             Given Interger return whether the number is palindrom or not ( Do not use str conversions ).
         """
         # Negative numbers and numbers ending with 0 (but not 0 itself) can't be palindrome

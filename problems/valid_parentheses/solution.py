@@ -1,6 +1,7 @@
 class Solution ():
     def is_valid_parentheses(self, exp: str) -> bool:
         f"""
+            LeetCode Level: Easy.
             Given expression of string containing just characters '(' ')' '{' '}' '[' ']'
             Determine if the input string is valid if:
                 1. Open brackets are closed by the same type of brackets.
