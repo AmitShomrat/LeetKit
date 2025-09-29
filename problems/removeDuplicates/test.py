@@ -8,4 +8,4 @@ class TestRemoveDuplicates(unittest.TestCase):
         nums = [1,1,1,3,4,6,8]
         k = self.problem.solve(nums)
         self.assertEqual(k,5)
-        self.assertEqual(nums,[1,3,4,6,8])    
+        self.assertEqual(nums,[1,3,4,6,8])
